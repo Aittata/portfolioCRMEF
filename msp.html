@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.classList.remove('no-js')</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#2C3E50">
+  <title>MSP · Portfolio Saleh Ait Tata</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1A56A4',
+            gold: '#C8A951',
+            bg: '#FAFAFA',
+            textMain: '#1E1E1E',
+            textLight: '#6B7280',
+            border: '#E5E7EB',
+            secondary: '#2C3E50'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <!-- ═══ HEADER ═══ -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 14l9-5-9-5-9 5 9 5z"/>
+          <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+          <path d="M12 14l9-5-9-5-9 5 9 5zm0 0v6"/>
+        </svg>
+        <span class="logo-text-mobile">Portfolio Numérique</span>
+      </a>
+
+      <nav class="desktop-nav">
+        <a href="index.html">Accueil</a>
+        <a href="crmef.html">Formation</a>
+        <a href="msp.html" class="active">Mise en Situation Professionnelle</a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Menu de navigation" aria-expanded="false">
+        <span class="menu-toggle-box">
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </span>
+      </button>
+    </div>
+
+    <nav class="mobile-menu" aria-hidden="true">
+      <div class="mobile-menu-nav">
+        <a href="index.html">Accueil</a>
+        <a href="crmef.html">Formation</a>
+        <a href="msp.html" class="active">Mise en Situation Professionnelle</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══ PAGE HEADER ═══ -->
+    <section class="page-header bg-gradient-msp">
+      <div class="page-header-inner container reveal-up">
+        <h1 class="text-3xl md:text-4xl font-bold mb-4 text-white">Mise en Situation Professionnelle</h1>
+      </div>
+    </section>
+
+    <!-- ═══ ÉTABLISSEMENT D'ACCUEIL ═══ -->
+    <section class="section-white section-padding">
+      <div class="container">
+        <div class="text-center mb-10 reveal">
+          <span class="section-label justify-center">Établissement</span>
+          <h2 class="section-title">Établissement d'Accueil</h2>
+          <div class="divider-gradient mt-4"></div>
+        </div>
+
+        <div class="mx-auto max-w-3xl bg-white border border-border rounded-xl overflow-hidden shadow-sm reveal-up">
+          <div class="p-8 md:p-10 flex flex-col sm:flex-row sm:items-center sm:justify-between bg-gradient-school">
+            <div>
+              <h3 class="text-2xl md:text-3xl font-bold text-white">Lycée Collégial<br>Ben Toumert</h3>
+            </div>
+            <div class="mt-4 sm:mt-0 text-right">
+              <p class="text-blue-100 font-medium">Circonscription : Massira I</p>
+              <p class="text-blue-100 flex items-center gap-2 sm:justify-end mt-1">
+                <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                Marrakech
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 mx-auto max-w-3xl diaporama reveal-up delay-200" id="diaporama-msp">
+          <div class="diaporama-slide active">
+            <img src="assets/diaporama/msp/0.jpeg" alt="Établissement" onerror="this.closest('.diaporama-slide').style.display='none'">
+          </div>
+          <div class="diaporama-slide">
+            <img src="assets/diaporama/msp/1.jpeg" alt="Établissement" onerror="this.closest('.diaporama-slide').style.display='none'">
+          </div>
+          <div class="diaporama-slide">
+            <img src="assets/diaporama/msp/2.jpeg" alt="Établissement" onerror="this.closest('.diaporama-slide').style.display='none'">
+          </div>
+          <div class="diaporama-slide">
+            <img src="assets/diaporama/msp/3.jpeg" alt="Établissement" onerror="this.closest('.diaporama-slide').style.display='none'">
+          </div>
+          <div class="diaporama-slide">
+            <img src="assets/diaporama/msp/4.jpeg" alt="Établissement" onerror="this.closest('.diaporama-slide').style.display='none'">
+          </div>
+          <div class="diaporama-dots" id="diaporama-dots-msp"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ KPI RIBBON ═══ -->
+    <section class="section-bg">
+      <div class="container py-6 md:py-8">
+        <div class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4">
+          <div class="bg-white rounded-xl shadow-sm border border-border p-4 reveal-up">
+            <div class="flex items-center gap-2 mb-1">
+              <div class="w-8 h-8 rounded-lg bg-blue-50 flex items-center justify-center flex-shrink-0">
+                <svg width="16" height="16" fill="none" stroke="#1A56A4" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <span class="text-[10px] font-semibold uppercase tracking-wider text-textLight">Total Élèves</span>
+            </div>
+            <div class="text-2xl md:text-3xl font-bold text-textMain">1 405</div>
+          </div>
+
+          <div class="bg-white rounded-xl shadow-sm border border-border p-4 reveal-up delay-100">
+            <div class="flex items-center gap-2 mb-1">
+              <div class="w-8 h-8 rounded-lg bg-emerald-50 flex items-center justify-center flex-shrink-0">
+                <svg width="16" height="16" fill="none" stroke="#059669" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                  <line x1="3" y1="9" x2="21" y2="9"/>
+                  <line x1="9" y1="21" x2="9" y2="9"/>
+                </svg>
+              </div>
+              <span class="text-[10px] font-semibold uppercase tracking-wider text-textLight">Total Classes</span>
+            </div>
+            <div class="text-2xl md:text-3xl font-bold text-textMain">34</div>
+            <p class="text-[11px] text-textLight mt-0.5">12 1AC · 10 2AC · 12 3AC</p>
+          </div>
+
+          <div class="bg-white rounded-xl shadow-sm border border-border p-4 reveal-up delay-200">
+            <div class="flex items-center gap-2 mb-1">
+              <div class="w-8 h-8 rounded-lg bg-amber-50 flex items-center justify-center flex-shrink-0">
+                <svg width="16" height="16" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+                  <circle cx="9" cy="7" r="4"/>
+                  <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                </svg>
+              </div>
+              <span class="text-[10px] font-semibold uppercase tracking-wider text-textLight">Enseignants</span>
+            </div>
+            <div class="text-2xl md:text-3xl font-bold text-textMain">45</div>
+            <p class="text-[11px] text-textLight mt-0.5">Total personnel : 54</p>
+          </div>
+
+          <div class="bg-white rounded-xl shadow-sm border border-border p-4 reveal-up delay-300">
+            <div class="flex items-center gap-2 mb-1">
+              <div class="w-8 h-8 rounded-lg bg-violet-50 flex items-center justify-center flex-shrink-0">
+                <svg width="16" height="16" fill="none" stroke="#7C3AED" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                  <polyline points="9 22 9 12 15 12 15 22"/>
+                </svg>
+              </div>
+              <span class="text-[10px] font-semibold uppercase tracking-wider text-textLight">Salles</span>
+            </div>
+            <div class="text-2xl md:text-3xl font-bold text-textMain">33</div>
+          </div>
+
+          <div class="bg-white rounded-xl shadow-sm border border-border p-4 reveal-up delay-400">
+            <div class="flex items-center gap-2 mb-1">
+              <div class="w-8 h-8 rounded-lg bg-cyan-50 flex items-center justify-center flex-shrink-0">
+                <svg width="16" height="16" fill="none" stroke="#0891B2" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/>
+                  <line x1="8" y1="21" x2="16" y2="21"/>
+                  <line x1="12" y1="17" x2="12" y2="21"/>
+                </svg>
+              </div>
+              <span class="text-[10px] font-semibold uppercase tracking-wider text-textLight">Salle informatique</span>
+            </div>
+            <div class="text-2xl md:text-3xl font-bold text-textMain">1</div>
+            <p class="text-[11px] text-textLight mt-0.5">Équipée de 18 postes</p>
+          </div>
+
+          <div class="bg-white rounded-xl shadow-sm border border-border p-4 reveal-up delay-500">
+            <div class="flex items-center gap-2 mb-1">
+              <div class="w-8 h-8 rounded-lg bg-sky-50 flex items-center justify-center flex-shrink-0">
+                <svg width="16" height="16" fill="none" stroke="#0284C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="4" y="2" width="16" height="20" rx="2" ry="2"/>
+                  <line x1="9" y1="22" x2="15" y2="22"/>
+                  <line x1="12" y1="18" x2="12" y2="22"/>
+                </svg>
+              </div>
+              <span class="text-[10px] font-semibold uppercase tracking-wider text-textLight">Postes Informatiques</span>
+            </div>
+            <div class="text-2xl md:text-3xl font-bold text-textMain">18</div>
+            <p class="text-[11px] text-textLight mt-0.5">Ratio ~1 par élève (demi-groupe)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ RÉPARTITION DES ÉLÈVES ═══ -->
+    <section class="section-white section-padding">
+      <div class="container">
+        <div class="mb-10 reveal">
+          <span class="section-label">Répartition</span>
+          <h2 class="section-title">Répartition des Élèves par Niveau</h2>
+          <div class="divider-gradient mt-4"></div>
+        </div>
+
+        <div class="table-container reveal-up">
+          <table>
+            <thead>
+              <tr>
+                <th>Niveau</th>
+                <th class="text-center">Total</th>
+                <th class="text-center">Filles</th>
+                <th class="text-center">Nouveaux</th>
+                <th class="text-center">Classes</th>
+                <th class="text-center">Moy./Classe</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td data-label="Niveau">1ère Année</td>
+                <td data-label="Total" class="text-center">470</td>
+                <td data-label="Filles" class="text-center">190</td>
+                <td data-label="Nouveaux" class="text-center">400</td>
+                <td data-label="Classes" class="text-center">12</td>
+                <td data-label="Moy./Classe" class="text-center font-semibold">40</td>
+              </tr>
+              <tr>
+                <td data-label="Niveau">2ème Année</td>
+                <td data-label="Total" class="text-center">402</td>
+                <td data-label="Filles" class="text-center">185</td>
+                <td data-label="Nouveaux" class="text-center">298</td>
+                <td data-label="Classes" class="text-center">10</td>
+                <td data-label="Moy./Classe" class="text-center font-semibold">41,2</td>
+              </tr>
+              <tr>
+                <td data-label="Niveau">3ème Année</td>
+                <td data-label="Total" class="text-center">490</td>
+                <td data-label="Filles" class="text-center">266</td>
+                <td data-label="Nouveaux" class="text-center">316</td>
+                <td data-label="Classes" class="text-center">12</td>
+                <td data-label="Moy./Classe" class="text-center font-semibold">42,5</td>
+              </tr>
+            </tbody>
+            <tfoot>
+              <tr>
+                <td data-label="Niveau">Tout les niveaux</td>
+                <td data-label="Total" class="text-center">1 362</td>
+                <td data-label="Filles" class="text-center">641</td>
+                <td data-label="Nouveaux" class="text-center">1 014</td>
+                <td data-label="Classes" class="text-center">34</td>
+                <td data-label="Moy./Classe" class="text-center">41,2</td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+    </section>
+
+    <!-- ═══ RAPPORT DE STAGE ═══ -->
+    <section class="section-bg section-padding">
+      <div class="container">
+        <div class="text-center mb-10 reveal">
+          <span class="section-label justify-center">Rapport</span>
+          <h2 class="section-title">Rapport de Mise en Situation Professionnelle</h2>
+          <div class="divider-gradient mt-4"></div>
+        </div>
+
+        <div class="mt-10 max-w-4xl mx-auto text-center reveal-up">
+          <p class="text-lg md:text-xl leading-relaxed">
+            Ce rapport propose une analyse transversale de mon contexte de stage au Lycée Collégial. Il détaille la configuration infrastructurelle de l'établissement, les ressources techniques disponibles en salle d'informatique, ainsi que les choix d'organisation pédagogique et administrative qui ont structuré ma mise en situation professionnelle.
+          </p>
+          <div class="h-6"></div>
+        </div>
+
+        <div class="max-w-3xl mx-auto text-center reveal-up">
+          <button class="btn btn-primary btn-lg" onclick="openModal('pdfs/msp/rapport_msp.pdf', 'Rapport de MSP')">
+            Consulter le Rapport
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ ANALYSE ═══ -->
+    <section class="section-white section-padding">
+      <div class="container">
+        <div class="text-center mb-10 reveal">
+          <span class="section-label justify-center">Réflexion</span>
+          <h2 class="section-title">Analyse des Pratiques et Défis</h2>
+          <div class="divider-gradient mt-4"></div>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <div class="p-8 bg-white border border-border rounded-2xl shadow-sm hover:shadow-md transition-shadow reveal-up">
+            <div class="w-12 h-12 bg-blue-50 rounded-xl flex items-center justify-center mb-6">
+              <svg width="24" height="24" fill="none" stroke="#1A56A4" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Gestion de l'hétérogénéité</h3>
+            <p class="text-textLight leading-relaxed">
+              L'hétérogénéité des acquis en informatique nécessite une différenciation pédagogique constante. J'ai mis en place des stratégies de tutorat par les pairs et des situations-problèmes adaptables, permettant à chaque élève de progresser à son propre rythme.
+            </p>
+          </div>
+
+          <div class="p-8 bg-white border border-border rounded-2xl shadow-sm hover:shadow-md transition-shadow reveal-up delay-100">
+            <div class="w-12 h-12 bg-gold/10 rounded-xl flex items-center justify-center mb-6">
+              <svg width="24" height="24" fill="none" stroke="#C8A951" stroke-width="2" viewBox="0 0 24 24"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </div>
+            <h3 class="text-xl font-bold mb-4">Défis infrastructurels</h3>
+            <p class="text-textLight leading-relaxed">
+              Face aux contraintes liées à la gestion du temps machine et aux aléas techniques, j'ai développé une agilité opérationnelle. La planification rigoureuse des séances et l'utilisation de scénarios pédagogiques optimisés ont été essentielles pour garantir l'efficacité des apprentissages.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-12 text-center reveal-up">
+          <p class="text-textLight italic max-w-2xl mx-auto">
+            "L'enseignant n'est pas seulement un transmetteur de savoir, mais un architecte de situations d'apprentissage bienveillantes, transformant chaque obstacle technique en une opportunité de développement logique."
+          </p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-copy">&copy; 2026 · Saleh Ait Tata</div>
+      <div>CRMEF Ibn Rochd – Promotion 2026</div>
+      <div><a href="mailto:saleh.aittata23@gmail.com" class="footer-link">saleh.aittata23@gmail.com</a></div>
+    </div>
+  </footer>
+
+  <!-- ═══ MODAL PDF ═══ -->
+  <div id="modal-overlay">
+    <div id="modal-box">
+      <div class="modal-header">
+        <h3 id="modal-title"></h3>
+        <div class="modal-actions">
+          <button id="modal-close" class="modal-close" aria-label="Fermer">&times;</button>
+        </div>
+      </div>
+      <object id="modal-object" type="application/pdf" class="w-full flex-1 border-0" style="min-height:0;">
+        <div class="flex flex-col items-center justify-center p-8 text-center h-full bg-gray-50 text-textMain">
+          <p class="mb-4 text-gray-600">L'aperçu du PDF n'est pas supporté ou est bloqué par votre navigateur.</p>
+          <a id="modal-fallback-link" href="#" target="_blank" class="btn btn-primary">
+            Ouvrir le document dans un nouvel onglet
+          </a>
+        </div>
+      </object>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

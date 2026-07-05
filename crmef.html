@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <script>document.documentElement.classList.remove('no-js')</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#1A56A4">
+  <title>Formation · Portfolio Saleh Ait Tata</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1A56A4',
+            gold: '#C8A951',
+            bg: '#FAFAFA',
+            textMain: '#1E1E1E',
+            textLight: '#6B7280',
+            border: '#E5E7EB'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <!-- ═══ HEADER ═══ -->
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 14l9-5-9-5-9 5 9 5z"/>
+          <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.055a11.952 11.952 0 00-6.824-2.998 12.078 12.078 0 01.665-6.479L12 14z"/>
+          <path d="M12 14l9-5-9-5-9 5 9 5zm0 0v6"/>
+        </svg>
+        <span class="logo-text-mobile">Portfolio Numérique</span>
+      </a>
+
+      <nav class="desktop-nav">
+        <a href="index.html">Accueil</a>
+        <a href="crmef.html" class="active">Formation</a>
+        <a href="msp.html">Mise en Situation Professionnelle</a>
+      </nav>
+
+      <button class="menu-toggle" aria-label="Menu de navigation" aria-expanded="false">
+        <span class="menu-toggle-box">
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+          <span class="menu-toggle-bar"></span>
+        </span>
+      </button>
+    </div>
+
+    <nav class="mobile-menu" aria-hidden="true">
+      <div class="mobile-menu-nav">
+        <a href="index.html">Accueil</a>
+        <a href="crmef.html" class="active">Formation</a>
+        <a href="msp.html">Mise en Situation Professionnelle</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ═══ PAGE HEADER ═══ -->
+    <section class="page-header bg-gradient-msp">
+      <div class="page-header-inner container reveal-up">
+        <h1 class="text-3xl md:text-4xl font-bold mb-4 text-white">Formation au CRMEF Ibn Rochd</h1>
+      </div>
+    </section>
+
+    <!-- ═══ APERÇU ═══ -->
+    <section class="section-white section-padding">
+      <div class="container">
+        <div class="reveal-up">
+          <span class="section-label">Aperçu</span>
+          <p class="text-lg leading-relaxed">
+            La formation au CRMEF s'articule autour de plusieurs modules portant sur les dimensions pédagogiques, didactiques, professionnelles et disciplinaires du métier d'enseignant. Cette page regroupe les différents modules suivis ainsi que les rapports de synthèse réalisés dans le cadre de chacun d'eux.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ MODULES ═══ -->
+    <section class="section-bg section-padding">
+      <div class="container">
+        <div class="text-center mb-12 reveal">
+          <span class="section-label justify-center">Modules</span>
+          <h2 class="section-title">Modules de formation</h2>
+          <p class="text-secondary mt-4 max-w-2xl mx-auto">Cette section rassemble les différents modules suivis au cours de la formation ainsi que les rapports de synthèse associés.</p>
+          <div class="divider-gradient mt-6"></div>
+        </div>
+
+        <div class="space-y-3" id="modules-accordion">
+
+          <!-- ══ Semestre 1 ══ -->
+          <div class="reveal-up">
+            <h3 class="text-lg font-bold text-gold mt-8 mb-4 flex items-center gap-3">
+              <span class="w-8 h-px bg-gold opacity-40"></span>
+              Semestre 1
+            </h3>
+          </div>
+
+          <!-- M04 — Didactique de l'informatique -->
+          <div class="module-card reveal-up delay-100">
+            <button class="module-trigger" data-content="content-m04" aria-expanded="false" style="background: #e3f5e8;">
+              <span class="module-name">Didactique de l'informatique</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m04" class="module-content hidden">
+              <p>Ce module explore les fondements théoriques de la didactique appliquée à l'enseignement de l'informatique au collège. Il analyse les concepts de transposition didactique, de situation-problème et de construction des apprentissages. Une attention particulière est accordée au rôle de l'erreur dans le processus d'apprentissage ainsi qu'au développement de la pensée algorithmique et computationnelle. Le rapport souligne l'importance de dépasser la simple maîtrise technique des outils numériques pour construire de véritables compétences intellectuelles chez les apprenants.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Didactique de l\'informatique.pdf', 'Didactique de l\'informatique')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M05 — Planification des apprentissages -->
+          <div class="module-card reveal-up delay-200">
+            <button class="module-trigger" data-content="content-m05" aria-expanded="false" style="background: #e3f5e8;">
+              <span class="module-name">Planification des apprentissages</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m05" class="module-content hidden">
+              <p>Ce module est consacré à la préparation et à l'organisation de l'action pédagogique. Il couvre les différents niveaux de planification, depuis la programmation annuelle jusqu'à la préparation détaillée des séances. Le rapport présente la construction des fiches pédagogiques, la formulation des objectifs selon la taxonomie de Bloom et la conception de situations-problèmes cohérentes avec l'Approche par Compétences. Il met également en avant l'importance de l'évaluation continue et de l'ajustement réflexif des pratiques.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Planification.pdf', 'Planification des apprentissages')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M06 — Gestion des apprentissages 1 -->
+          <div class="module-card reveal-up delay-300">
+            <button class="module-trigger" data-content="content-m06" aria-expanded="false" style="background: #e3f5e8;">
+              <span class="module-name">Gestion des apprentissages 1</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m06" class="module-content hidden">
+              <p>Ce module pose les bases de l'organisation et de la gestion des situations d'enseignement-apprentissage. Il traite des dimensions pédagogiques, didactiques et organisationnelles du métier d'enseignant. Le rapport met en évidence l'importance de prendre en compte les différents styles d'apprentissage, d'organiser efficacement l'espace et le temps pédagogiques et de développer des stratégies de communication favorisant la motivation et l'engagement des apprenants.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Gestion 1.pdf', 'Gestion des apprentissages 1')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M03 — Sciences de l'éducation -->
+          <div class="module-card reveal-up delay-400">
+            <button class="module-trigger" data-content="content-m03" aria-expanded="false" style="background: #ede4f5;">
+              <span class="module-name">Sciences de l'éducation</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m03" class="module-content hidden">
+              <p>Ce module fournit les bases théoriques et psychologiques nécessaires à la compréhension des processus d'enseignement-apprentissage. Il traite du développement cognitif et affectif de l'adolescent, des principales théories de l'apprentissage et des fondements de l'Approche par Compétences. Le rapport met en évidence l'importance de la prise en compte de l'hétérogénéité des élèves, de la dynamique de groupe et de la transposition didactique dans la construction des situations d'apprentissage.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Sciences d\'éducation.pdf', 'Sciences de l\'éducation')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M07 — Méthodologie de la Recherche -->
+          <div class="module-card reveal-up">
+            <button class="module-trigger" data-content="content-m07" aria-expanded="false" style="background: #ede4f5;">
+              <span class="module-name">Méthodologie de la recherche action</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m07" class="module-content hidden">
+              <p>Ce module est consacré à la recherche-action en milieu éducatif. Le rapport explore la problématique complexe de la vie en internat et en foyer, en analysant l'impact des conditions d'hébergement sur la déviance et le décrochage scolaire. Fondé sur un diagnostic immersif de terrain, ce document dépasse le simple constat pour proposer un plan d'intervention concret. Il s'articule autour du suivi scolaire, de l'animation structurée, du soutien psychologique et de la régulation sociale positive afin de transformer ces lieux d'hébergement en véritables vecteurs de réussite et d'intégration.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Recherche‑Action_vf.pdf', 'Recherche‑Action')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M01 — Architecture des systèmes informatiques -->
+          <div class="module-card reveal-up delay-100">
+            <button class="module-trigger" data-content="content-m01" aria-expanded="false" style="background: #e3ecf7;">
+              <span class="module-name">Architecture des systèmes informatiques</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m01" class="module-content hidden">
+              <p>Ce module démystifie le fonctionnement matériel et logique de l'ordinateur. Le rapport retrace le cycle de traitement de l'information, depuis l'architecture de Von Neumann jusqu'aux systèmes de numération et au codage binaire. Il approfondit également l'algèbre de Boole et la logique combinatoire, montrant comment ces concepts théoriques peuvent être transformés en situations d'apprentissage concrètes et accessibles aux collégiens. L'objectif est de permettre au futur enseignant de maîtriser les principes fondamentaux qui gouvernent le fonctionnement des systèmes informatiques.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Architecture des systèmes informatiques.pdf', 'Architecture des systèmes informatiques')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M02 — Algorithme et programmation -->
+          <div class="module-card reveal-up delay-200">
+            <button class="module-trigger" data-content="content-m02" aria-expanded="false" style="background: #e3ecf7;">
+              <span class="module-name">Algorithme et programmation</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m02" class="module-content hidden">
+              <p>Ce module introduit les fondements de la pensée algorithmique et de la programmation. Le rapport présente les notions d'algorithme, de structures de données, de fonctions, de récursivité et d'évaluation des algorithmes, ainsi que leur mise en œuvre à travers le langage Python. Il souligne l'importance des situations-problèmes et de l'apprentissage par la pratique pour développer chez les apprenants les compétences de raisonnement logique et de résolution de problèmes.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Algorithme et programmation.pdf', 'Algorithme et programmation')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M08 — Apprentissage numérique (TICE) -->
+          <div class="module-card reveal-up delay-300">
+            <button class="module-trigger" data-content="content-m08" aria-expanded="false" style="background: #e3ecf7;">
+              <span class="module-name">Apprentissage numérique (TICE)</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m08" class="module-content hidden">
+              <p>Ce module aborde les enjeux et les stratégies d'intégration des Technologies de l'Information et de la Communication pour l'Enseignement. Il explore les modèles d'intégration pédagogique du numérique, notamment SAMR et RABY, ainsi que les questions liées à l'usage responsable et éthique des technologies. Le rapport met en évidence la conception et l'utilisation de ressources éducatives numériques, tout en soulignant l'apport croissant de l'intelligence artificielle générative dans la création de contenus pédagogiques innovants, inclusifs et interactifs.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Apprentissage numérique (TICE).pdf', 'Apprentissage numérique (TICE)')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- ══ Semestre 2 ══ -->
+          <div class="reveal-up">
+            <h3 class="text-lg font-bold text-gold mt-10 mb-4 flex items-center gap-3">
+              <span class="w-8 h-px bg-gold opacity-40"></span>
+              Semestre 2
+            </h3>
+          </div>
+
+          <!-- M09 — Réseaux informatiques -->
+          <div class="module-card reveal-up delay-100">
+            <button class="module-trigger" data-content="content-m09" aria-expanded="false" style="background: #e3ecf7;">
+              <span class="module-name">Réseaux informatiques</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m09" class="module-content hidden">
+              <p>Ce module porte sur les principes fondamentaux des réseaux informatiques et de la communication numérique. Il présente les différents types de réseaux, les topologies, les modèles de référence ainsi que les mécanismes de partage des ressources. Le rapport explore également les enjeux liés à la cybersécurité et à l'éducation au numérique. Il montre comment les situations de panne ou de dysfonctionnement peuvent être exploitées comme supports pédagogiques pour développer l'esprit d'investigation des apprenants.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Réseaux informatiques.pdf', 'Réseaux informatiques')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M10 — Technologies et développement web -->
+          <div class="module-card reveal-up delay-200">
+            <button class="module-trigger" data-content="content-m10" aria-expanded="false" style="background: #e3ecf7;">
+              <span class="module-name">Technologies et développement web</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m10" class="module-content hidden">
+              <p>Ce module explore les technologies fondamentales du Web et les principes de conception des applications web. Il aborde la structuration des pages avec HTML, la mise en forme avec CSS, l'interactivité grâce à JavaScript et les traitements côté serveur. Le rapport souligne l'importance de l'apprentissage par la pratique et par projet afin de permettre aux apprenants de devenir non seulement utilisateurs mais également concepteurs de solutions numériques répondant à des besoins réels.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Technologies et développement Web.pdf', 'Technologies et développement web')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M15 — La vie scolaire -->
+          <div class="module-card reveal-up delay-300">
+            <button class="module-trigger" data-content="content-m15" aria-expanded="false" style="background: #ede4f5;">
+              <span class="module-name">Vie scolaire</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m15" class="module-content hidden">
+              <p>Ce module met en lumière le rôle de l'établissement scolaire comme espace de formation, de socialisation et de développement personnel. Il aborde les dimensions éducatives liées à la citoyenneté, à la prévention, à la vie associative et à l'engagement des apprenants. Le rapport montre comment les clubs scolaires, les projets éducatifs et les activités parascolaires contribuent à la formation de citoyens responsables, autonomes et capables d'utiliser les technologies numériques de manière éthique et réfléchie.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Vie scoalire.pdf', 'La vie scolaire')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M16 — Éthique du métier -->
+          <div class="module-card reveal-up delay-400">
+            <button class="module-trigger" data-content="content-m16" aria-expanded="false" style="background: #ede4f5;">
+              <span class="module-name">Éthique du métier</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m16" class="module-content hidden">
+              <p>Ce module traite des dimensions éthiques, juridiques et déontologiques de la profession enseignante. Il met en lumière les responsabilités de l'enseignant dans la gestion des apprentissages, la protection des données, la sécurité numérique et le respect du cadre législatif national. Le rapport montre également comment l'enseignant contribue à la formation de citoyens responsables en intégrant les valeurs de respect, d'équité, de citoyenneté numérique et de responsabilité sociale dans sa pratique quotidienne.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Ethiques de métier.pdf', 'Éthique du métier')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M11 — Gestion des apprentissages 2 -->
+          <div class="module-card reveal-up">
+            <button class="module-trigger" data-content="content-m11" aria-expanded="false" style="background: #e3f5e8;">
+              <span class="module-name">Gestion des apprentissages 2</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m11" class="module-content hidden">
+              <p>Ce module approfondit la gestion des dynamiques de groupe et des interactions en classe. Il aborde la résolution des conflits, la gestion des comportements perturbateurs et l'adaptation aux imprévus pédagogiques ou techniques. Le rapport montre comment l'enseignant peut développer une posture de médiateur favorisant un climat de classe positif, propice à l'apprentissage. Il souligne également l'intérêt des technologies numériques comme outils de motivation et d'implication des apprenants.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Gestion des apprentissages 2.pdf', 'Gestion des apprentissages 2')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M12 — Évaluation des apprentissages, soutien et remédiation -->
+          <div class="module-card reveal-up delay-100">
+            <button class="module-trigger" data-content="content-m12" aria-expanded="false" style="background: #e3f5e8;">
+              <span class="module-name">Évaluation des apprentissages, soutien et remédiation</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m12" class="module-content hidden">
+              <p>Ce module présente les fondements théoriques et méthodologiques de l'évaluation dans le cadre de l'Approche par Compétences. Il aborde les différentes formes d'évaluation, les principes docimologiques ainsi que l'analyse des résultats d'apprentissage. Le rapport insiste sur l'exploitation pédagogique de l'erreur et sur la mise en place d'activités de soutien et de remédiation adaptées aux besoins des apprenants. L'objectif est de faire de l'évaluation un véritable outil au service des apprentissages.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Evaluation des apprentissages, soutien et remédiation.pdf', 'Évaluation des apprentissages, soutien et remédiation')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M13 — Atelier de production didactique -->
+          <div class="module-card reveal-up delay-200">
+            <button class="module-trigger" data-content="content-m13" aria-expanded="false" style="background: #e3f5e8;">
+              <span class="module-name">Atelier de production didactique</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m13" class="module-content hidden">
+              <p>Ce module est consacré à la conception de ressources pédagogiques adaptées à l'enseignement de l'informatique. Il traite de l'élaboration de scénarios d'apprentissage, de la création de supports numériques et matériels ainsi que du développement d'outils d'évaluation. Le rapport met en évidence l'importance de concevoir des ressources tenant compte de l'hétérogénéité des apprenants, des contraintes matérielles du laboratoire informatique et des objectifs visés par les programmes officiels.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Atelier de production didactique.pdf', 'Atelier de production didactique')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+          <!-- M14 — Atelier d'analyse de pratiques professionnelles -->
+          <div class="module-card reveal-up delay-300">
+            <button class="module-trigger" data-content="content-m14" aria-expanded="false" style="background: #e3f5e8;">
+              <span class="module-name">Atelier d'analyse de pratiques professionnelles</span>
+              <svg class="module-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </button>
+            <div id="content-m14" class="module-content hidden">
+              <p>Ce module place la réflexivité au cœur du développement professionnel de l'enseignant. À travers l'observation de séances, l'exploitation de grilles d'analyse et l'étude de situations réelles de classe, il permet de développer une posture critique et constructive face aux pratiques pédagogiques. Le rapport montre comment l'analyse des interactions, des choix didactiques et des stratégies pédagogiques favorise l'amélioration continue des compétences professionnelles. L'analyse croisée entre pairs constitue également un levier important pour enrichir la réflexion et la professionnalisation.</p>
+              <button class="btn btn-primary btn-sm" onclick="openModal('pdfs/modules/Rapport Atelier d\'analyse de pratiques professionnelles.pdf', 'Atelier d\'analyse de pratiques professionnelles')">Consulter le Rapport</button>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ BILAN ═══ -->
+    <section class="section-white section-padding border-t border-gray-200">
+      <div class="container">
+        <div class="text-center mb-12 reveal-up">
+          <span class="section-label justify-center">Bilan de l'expérience</span>
+          <h2 class="section-title">Ce que je retiens de ma formation</h2>
+          <p class="text-secondary mt-4 max-w-2xl mx-auto">
+            Cette année au CRMEF a été une véritable passerelle entre la théorie académique et la réalité du terrain. Elle m'a permis de forger mon identité d'enseignant et de structurer ma vision pédagogique.
+          </p>
+          <div class="divider-gradient mt-6"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 reveal-up delay-100">
+          
+          <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow duration-300">
+            <div class="w-12 h-12 bg-blue-50 text-primary rounded-xl flex items-center justify-center mb-6">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-textMain mb-3">Posture Professionnelle</h3>
+            <p class="text-textLight leading-relaxed">
+              J'ai appris à passer du statut d'étudiant à celui de concepteur de situations d'apprentissage. J'ai compris l'importance de l'éthique, de l'équité, et de la gestion de classe pour instaurer un climat de confiance et de respect mutuel avec les élèves.
+            </p>
+          </div>
+
+          <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow duration-300">
+            <div class="w-12 h-12 bg-yellow-50 text-gold rounded-xl flex items-center justify-center mb-6">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                <polyline points="2 17 12 22 22 17"></polyline>
+                <polyline points="2 12 12 17 22 12"></polyline>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-textMain mb-3">Ingénierie Didactique</h3>
+            <p class="text-textLight leading-relaxed">
+              La maîtrise de la transposition didactique a été une révélation. Savoir transformer un "savoir savant" en informatique complexe en un "savoir enseigné" accessible, via l'Approche par Compétences (APC) et des situations-problèmes contextualisées.
+            </p>
+          </div>
+
+          <div class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 hover:shadow-md transition-shadow duration-300">
+            <div class="w-12 h-12 bg-blue-50 text-primary rounded-xl flex items-center justify-center mb-6">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6">
+                <path d="M2 12h4l3-9 5 18 3-9h5"></path>
+              </svg>
+            </div>
+            <h3 class="text-xl font-bold text-textMain mb-3">Pratique Réflexive</h3>
+            <p class="text-textLight leading-relaxed">
+              L'analyse de mes propres pratiques et l'acceptation du "statut constructif de l'erreur" ont fondamentalement changé ma vision. Je suis désormais capable de m'auto-évaluer, de réguler mes méthodes en temps réel et de m'adapter à l'hétérogénéité des apprenants.
+            </p>
+          </div>
+
+        </div>
+
+        <div class="mt-12 bg-gray-50 rounded-2xl p-8 border border-gray-100 reveal-up delay-200">
+          <p class="text-lg text-textMain leading-relaxed italic text-center font-medium">
+            "En somme, cette formation ne m'a pas seulement doté d'outils techniques, elle m'a forgé une véritable identité pédagogique. Je me sens aujourd'hui prêt à assumer pleinement ma mission éducative, avec responsabilité, résilience et une volonté d'innovation continue au service de l'école marocaine."
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-copy">&copy; 2026 · Saleh Ait Tata</div>
+      <div>CRMEF Ibn Rochd – Promotion 2026</div>
+      <div><a href="mailto:saleh.aittata23@gmail.com" class="footer-link">saleh.aittata23@gmail.com</a></div>
+    </div>
+  </footer>
+
+  <!-- ═══ MODAL PDF ═══ -->
+  <div id="modal-overlay">
+    <div id="modal-box">
+      <div class="modal-header">
+        <h3 id="modal-title"></h3>
+        <div class="modal-actions">
+          <button id="modal-close" class="modal-close" aria-label="Fermer">&times;</button>
+        </div>
+      </div>
+      <object id="modal-object" type="application/pdf" class="w-full flex-1 border-0" style="min-height:0;">
+        <div class="flex flex-col items-center justify-center p-8 text-center h-full bg-gray-50 text-textMain">
+          <p class="mb-4 text-gray-600">L'aperçu du PDF n'est pas supporté ou est bloqué par votre navigateur.</p>
+          <a id="modal-fallback-link" href="#" target="_blank" class="btn btn-primary">
+            Ouvrir le document dans un nouvel onglet
+          </a>
+        </div>
+      </object>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
